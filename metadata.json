@@ -1,0 +1,6 @@
+{
+  "name": "TE4 FOODLAB",
+  "description": "Beyond Taste, Discover the Science. Platform digital interaktif stand Food Technology kelas XII TE 4 pada acara Market Day.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
